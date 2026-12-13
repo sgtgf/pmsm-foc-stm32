@@ -1,0 +1,29 @@
+# Keil MDK build output
+Objects/
+Listings/
+DebugConfig/
+Release/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.dep
+*.htm
+*.uvguix.*
+*.uvopt.bak
+*.uvproj.bak
+# Simulink codegen
+slprj/
+*_ert_rtw/
+*.slxc
+*.mexw64
+*.tlc
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
