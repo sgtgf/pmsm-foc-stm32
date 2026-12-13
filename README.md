@@ -48,7 +48,8 @@ pmsm-foc-stm32/
 │   │   ├── R_flux_identification_* 电阻/磁链辨识
 │   │   ├── adc.c / hall_sensor.c / drv8301.c  外设驱动（手写）
 │   ├── user/                  板级初始化、OLED、USB 通信、主循环
-│   └── stm32_drv8301_keil.uvprojx   Keil 工程
+│   ├── Libraries/             STM32F4xx 标准外设库 + CMSIS DSP（ST/ARM 官方）
+│   └── Keil_Project/          Keil MDK 工程（stm32_drv8301_keil.uvprojx）
 ├── simulink/
 │   ├── foc.slx                    顶层 FOC 模型（含代码生成配置）
 │   ├── PMSM_FOC_dian_liu_huan.slx 电流环模型
@@ -59,7 +60,7 @@ pmsm-foc-stm32/
 ## 编译
 
 1. 安装 **Keil MDK 5** + `Keil.STM32F4xx_DFP`（>= 2.17.1）
-2. 打开 `firmware/stm32_drv8301_keil.uvprojx`
+2. 打开 `firmware/Keil_Project/stm32_drv8301_keil.uvprojx`
 3. 编译目标 `Debug`，下载到板子
 
 Simulink 侧（可选，改算法时用）：
